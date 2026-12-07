@@ -30,7 +30,7 @@ if not exist "%GAME%\Modules\CoastalEmbark\SubModule.xml" (
     exit /b 1
 )
 
-powershell -NoProfile -Command "(Get-Content -Raw -LiteralPath '%~dp0WorkshopCreate.xml').Replace('GAME_PATH','%GAME%').Replace('IMAGE_PATH','%~dp0steam_workshop_image.jpg') | Set-Content -LiteralPath '%TEMP%\CoastalEmbark_WorkshopCreate.xml'"
+powershell -NoProfile -Command "(Get-Content -Raw -LiteralPath '%~dp0WorkshopCreate.xml').Replace('GAME_PATH','%GAME%').Replace('IMAGE_PATH','%~dp0steam_workshop_image.jpg').Replace('&','&amp;') | Set-Content -LiteralPath '%TEMP%\CoastalEmbark_WorkshopCreate.xml'"
 
 echo Uploading Coastal Embark to the Steam Workshop...
 echo (Steam must be running and signed in, Steam Cloud enabled)

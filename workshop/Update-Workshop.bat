@@ -32,7 +32,7 @@ if not exist "%GAME%\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.SteamWor
     exit /b 1
 )
 
-powershell -NoProfile -Command "(Get-Content -Raw -LiteralPath '%~dp0WorkshopUpdate.xml').Replace('GAME_PATH','%GAME%').Replace('WORKSHOP_ITEM_ID','%ITEM_ID%') | Set-Content -LiteralPath '%TEMP%\CoastalEmbark_WorkshopUpdate.xml'"
+powershell -NoProfile -Command "(Get-Content -Raw -LiteralPath '%~dp0WorkshopUpdate.xml').Replace('GAME_PATH','%GAME%').Replace('WORKSHOP_ITEM_ID','%ITEM_ID%').Replace('&','&amp;') | Set-Content -LiteralPath '%TEMP%\CoastalEmbark_WorkshopUpdate.xml'"
 
 echo Updating Coastal Embark on the Steam Workshop...
 echo.
