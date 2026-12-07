@@ -1,0 +1,23 @@
+<Module>
+	<Name value="Coastal Embark"/>
+	<Id value="CoastalEmbark"/>
+	<Version value="v1.0.0"/>
+	<DefaultModule value="false"/>
+	<ModuleCategory value="Singleplayer"/>
+	<ModuleType value="Community"/>
+	<DependedModules>
+		<DependedModule Id="Native"/>
+		<DependedModule Id="SandBoxCore"/>
+		<DependedModule Id="SandBox"/>
+		<DependedModule Id="CustomBattle"/>
+		<DependedModule Id="NavalDLC"/>
+	</DependedModules>
+	<SubModules>
+		<SubModule>
+			<Name value="CoastalEmbark"/>
+			<DLLName value="CoastalEmbark.dll"/>
+			<SubModuleClassType value="CoastalEmbark.SubModule"/>
+			<Tags/>
+		</SubModule>
+	</SubModules>
+</Module>
