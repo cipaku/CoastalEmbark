@@ -18,8 +18,7 @@ If a game update changes the code shape, the patches fail safe: the transpiler l
 ## Requirements
 
 - Mount & Blade II: Bannerlord (tested target: v1.3.x with War Sails / NavalDLC)
-- War Sails DLC enabled
-- The mod hard-depends on `NavalDLC`; without it the launcher will not load it
+- War Sails DLC enabled (the mod auto-detects it at runtime; the launcher dependency is declared optional because the official launcher may not list the DLC module)
 
 ## Install (as a player)
 
