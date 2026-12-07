@@ -36,6 +36,13 @@ dotnet build src/CoastalEmbark/CoastalEmbark.csproj -p:GameFolder="C:\Program Fi
 
 The build outputs `CoastalEmbark.dll` directly into `module/CoastalEmbark/bin/Win64_Shipping_Client/`.
 
+If the game folder is missing or the DLLs are not found, the project automatically falls back to the
+[Bannerlord.ReferenceAssemblies](https://www.nuget.org/packages/Bannerlord.ReferenceAssemblies) NuGet packages
+(metadata-only copies of the game's assemblies), so it also builds game-free — that is what the
+[CI workflow](.github/workflows/build.yml) does. Each successful run publishes an install-ready
+`CoastalEmbark` artifact containing the whole `module/CoastalEmbark` folder with the compiled DLL:
+download it from the run page under **Artifacts**, unzip, and drop the folder into `Modules`.
+
 ## Known limitations
 
 - Clicking water *immediately* next to the shore (inside the native "dead zone") walks your party to the water's edge instead of embarking — this is native behavior shared with NPC parties; click further out.
