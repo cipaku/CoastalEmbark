@@ -26,8 +26,8 @@ image, then calls the uploader with `WorkshopCreate.xml`. When it finishes:
 ## Future updates
 
 1. Update the mod files in `Modules\CoastalEmbark` (new DLL etc.).
-2. Open `Update-Workshop.bat` in Notepad, set `ITEM_ID` to your item's ID,
-   optionally edit the change notes in `WorkshopUpdate.xml`.
+2. `WorkshopUpdate.xml` already contains the item ID (3852334860); optionally edit the
+   change notes.
 3. Double-click `Update-Workshop.bat`.
 
 ## Notes
