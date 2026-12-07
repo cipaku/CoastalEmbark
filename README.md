@@ -36,6 +36,12 @@ dotnet build src/CoastalEmbark/CoastalEmbark.csproj -p:GameFolder="C:\Program Fi
 
 The build outputs `CoastalEmbark.dll` directly into `module/CoastalEmbark/bin/Win64_Shipping_Client/`.
 
+## Publishing to Steam Workshop
+
+The game's official uploader can publish the mod; see [workshop/README.md](workshop/README.md).
+In short: download the `workshop` folder, double-click `Publish-Workshop.bat` with Steam running
+(first publish), then use `Update-Workshop.bat` with your item ID for future updates.
+
 If the game folder is missing or the DLLs are not found, the project automatically falls back to the
 [Bannerlord.ReferenceAssemblies](https://www.nuget.org/packages/Bannerlord.ReferenceAssemblies) NuGet packages
 (metadata-only copies of the game's assemblies), so it also builds game-free — that is what the

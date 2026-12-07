@@ -1,0 +1,14 @@
+<Tasks>
+    <GetItem>
+        <ItemId Value="WORKSHOP_ITEM_ID"/>
+    </GetItem>
+    <UpdateItem>
+        <ModuleFolder Value="GAME_PATH\Modules\CoastalEmbark"/>
+        <ChangeNotes Value="Updated mod files." />
+        <Tags>
+            <Tag Value="Utility" />
+            <Tag Value="Native" />
+            <Tag Value="Singleplayer" />
+        </Tags>
+    </UpdateItem>
+</Tasks>
