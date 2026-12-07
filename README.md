@@ -43,6 +43,10 @@ If the game folder is missing or the DLLs are not found, the project automatical
 `CoastalEmbark` artifact containing the whole `module/CoastalEmbark` folder with the compiled DLL:
 download it from the run page under **Artifacts**, unzip, and drop the folder into `Modules`.
 
+Tagging a version (`v*`, e.g. `v1.0.3`) additionally triggers the
+[release workflow](.github/workflows/release.yml), which attaches an install-ready zip
+(`CoastalEmbark-<tag>.zip`) to a GitHub Release on the tag's page.
+
 ## Known limitations
 
 - Clicking water *immediately* next to the shore (inside the native "dead zone") walks your party to the water's edge instead of embarking — this is native behavior shared with NPC parties; click further out.
