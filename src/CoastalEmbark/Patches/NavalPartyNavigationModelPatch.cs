@@ -21,7 +21,7 @@ internal static class NavalPartyNavigationModelPatch
             return;
         }
         MethodInfo target = AccessTools.Method(modelType, "CanPlayerNavigateToPosition");
-        MethodInfo prefix = AccessTools.Method(typeof(NavalPartyNavigationModelPatch), nameof(CanPlayerNavigateToPositionPrefix));
+        MethodInfo prefix = AccessTools.Method(typeof(NavalPartyNavigationModelPatch), nameof(Prefix));
         harmony.Patch(target, prefix: new HarmonyMethod(prefix));
         Debug.Print("[CoastalEmbark] Patched " + ModelTypeName + ".CanPlayerNavigateToPosition");
     }

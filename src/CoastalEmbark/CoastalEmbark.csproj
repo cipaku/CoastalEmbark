@@ -30,6 +30,10 @@
       <HintPath>$(GameBinFolder)\TaleWorlds.Core.dll</HintPath>
       <Private>false</Private>
     </Reference>
+    <Reference Include="TaleWorlds.ObjectSystem">
+      <HintPath>$(GameBinFolder)\TaleWorlds.ObjectSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
     <Reference Include="TaleWorlds.CampaignSystem">
       <HintPath>$(GameBinFolder)\TaleWorlds.CampaignSystem.dll</HintPath>
       <Private>false</Private>
