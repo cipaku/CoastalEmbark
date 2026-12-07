@@ -1,9 +1,9 @@
 <Tasks>
     <GetItem>
-        <ItemId Value="WORKSHOP_ITEM_ID"/>
+        <ItemId Value="PASTE_YOUR_ITEM_ID_HERE"/>
     </GetItem>
     <UpdateItem>
-        <ModuleFolder Value="GAME_PATH\Modules\CoastalEmbark"/>
+        <ModuleFolder Value="D:\Steam\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\CoastalEmbark"/>
         <ChangeNotes Value="Updated mod files." />
         <Tags>
             <Tag Value="Utility" />

@@ -2,14 +2,18 @@
 setlocal
 
 rem ============================================================
-rem  Coastal Embark - Steam Workshop publisher
+rem  Coastal Embark - Steam Workshop publisher (kit v2)
 rem  Double-click this file to upload the mod.
 rem
-rem  If your game is installed somewhere else, edit the GAME
-rem  line below to match your install folder.
+rem  If your game is NOT installed in
+rem  D:\Steam\steamapps\common\Mount & Blade II Bannerlord
+rem  also edit the paths in WorkshopCreate.xml to match.
 rem ============================================================
 
 set "GAME=D:\Steam\steamapps\common\Mount & Blade II Bannerlord"
+
+echo Coastal Embark Workshop Kit v2
+echo.
 
 if not exist "%GAME%\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.SteamWorkshop.exe" (
     echo [ERROR] Steam Workshop uploader not found in:
@@ -30,14 +34,17 @@ if not exist "%GAME%\Modules\CoastalEmbark\SubModule.xml" (
     exit /b 1
 )
 
-powershell -NoProfile -Command "(Get-Content -Raw -LiteralPath '%~dp0WorkshopCreate.xml').Replace('GAME_PATH','%GAME%').Replace('IMAGE_PATH','%~dp0steam_workshop_image.jpg').Replace('&','&amp;') | Set-Content -LiteralPath '%TEMP%\CoastalEmbark_WorkshopCreate.xml'"
+copy /Y "%~dp0steam_workshop_image.jpg" "%GAME%\Modules\CoastalEmbark\steam_workshop_image.jpg" >nul
 
-echo Uploading Coastal Embark to the Steam Workshop...
-echo (Steam must be running and signed in, Steam Cloud enabled)
+echo --- Config sent to the uploader ---
+type "%~dp0WorkshopCreate.xml"
+echo -----------------------------------
 echo.
-"%GAME%\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.SteamWorkshop.exe" "%TEMP%\CoastalEmbark_WorkshopCreate.xml"
+echo Uploading... Steam must be running and signed in.
+echo.
+"%GAME%\bin\Win64_Shipping_Client\TaleWorlds.MountAndBlade.SteamWorkshop.exe" "%~dp0WorkshopCreate.xml"
 echo.
 echo If no errors appeared above, the upload succeeded.
 echo The Workshop item page URL contains your Item ID - save it
-echo for future updates (see WorkshopUpdate.xml).
+echo for future updates (see WorkshopUpdate.xml and Update-Workshop.bat).
 pause

@@ -1,14 +1,14 @@
 <Tasks>
     <CreateItem/>
     <UpdateItem>
-        <ModuleFolder Value="GAME_PATH\Modules\CoastalEmbark"/>
+        <ModuleFolder Value="D:\Steam\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\CoastalEmbark"/>
         <ItemDescription Value="Lets the player embark a fleet exactly like NPC parties do: go to any coast on the campaign map and click the water to board your ships, and click land to disembark. Requires owning at least one ship - with no ships, the water cursor stays the vanilla cannot-travel icon, just like unmodded. Requires the War Sails DLC. Source code: https://github.com/cipaku/CoastalEmbark"/>
         <Tags>
             <Tag Value="Utility" />
             <Tag Value="Native" />
             <Tag Value="Singleplayer" />
         </Tags>
-        <Image Value="IMAGE_PATH"/>
+        <Image Value="D:\Steam\steamapps\common\Mount &amp; Blade II Bannerlord\Modules\CoastalEmbark\steam_workshop_image.jpg"/>
         <Visibility Value="Public"/>
     </UpdateItem>
 </Tasks>
