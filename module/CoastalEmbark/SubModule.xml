@@ -1,7 +1,7 @@
 <Module>
 	<Name value="Coastal Embark"/>
 	<Id value="CoastalEmbark"/>
-	<Version value="v1.0.3"/>
+	<Version value="v1.1.0"/>
 	<DefaultModule value="false"/>
 	<ModuleCategory value="Singleplayer"/>
 	<ModuleType value="Community"/>
@@ -20,6 +20,7 @@
 		<DependedModuleMetadata id="Sandbox" order="LoadBeforeThis"/>
 		<DependedModuleMetadata id="CustomBattle" order="LoadBeforeThis" optional="true"/>
 		<DependedModuleMetadata id="NavalDLC" order="LoadBeforeThis"/>
+		<DependedModuleMetadata id="Bannerlord.MBOptionScreen" order="LoadBeforeThis" optional="true"/>
 	</DependedModuleMetadatas>
 	<SubModules>
 		<SubModule>
