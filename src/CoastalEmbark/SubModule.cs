@@ -17,6 +17,7 @@ public class SubModule : MBSubModuleBase
             Harmony harmony = new Harmony(HarmonyId);
             Patches.NavalPartyNavigationModelPatch.Apply(harmony);
             Patches.CheckTransitionParallelPatch.Apply(harmony);
+            Patches.PerkHelperPatch.Apply(harmony);
         }
         catch (Exception e)
         {

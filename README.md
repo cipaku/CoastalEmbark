@@ -26,6 +26,17 @@ If a game update changes the code shape, the patches fail safe: the transpiler l
 2. Enable **Coastal Embark** in the Bannerlord launcher (singleplayer mod list), below the DLC modules.
 3. In game: buy or capture at least one ship, go to a coast, click the water.
 
+## Optional: MCM toggle
+
+If [Mod Configuration Menu v5](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) is installed,
+a **Coastal Embark** section appears in MCM's mod options with one setting:
+
+- **Perks affect prisoner escapes at sea** (default: off). Vanilla halves or disables the
+  Mounted Patrols, Keen Sight and Ransom Broker prisoner-escape perks while the party is at sea.
+  With this enabled, they apply at sea at full strength, just like on land.
+
+The mod works normally without MCM; the option simply isn't offered.
+
 ## Build (for developers)
 
 Requires the .NET SDK (any recent version) and a Bannerlord installation.
