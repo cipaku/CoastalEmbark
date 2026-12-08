@@ -14,7 +14,7 @@ internal static class PerkHelperPatch
             prefix: new HarmonyMethod(AccessTools.Method(typeof(PerkHelperPatch), nameof(AddPerkBonusForPartyPrefix))));
     }
 
-    private static void Prefix(PerkObject perk, ref BattleEnvironment battleEnvironment)
+    private static void AddPerkBonusForPartyPrefix(PerkObject perk, ref BattleEnvironment battleEnvironment)
     {
         if (!Settings.McmBridge.TryGetPerksWorkAtSea())
         {
