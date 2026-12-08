@@ -10,7 +10,7 @@ A Mount &amp; Blade II: Bannerlord mod for the **War Sails** expansion that lets
 
 ## How it works (two surgical Harmony patches)
 
-1. `NavalDLC.GameComponents.NavalPartyNavigationModel.CanPlayerNavigateToPosition` — vanilla returns `false` whenever the main party is on land and the clicked position is water (this is the disabled cursor). The prefix reroutes that one case through the same path check the AI uses (`NavigationType.All` invalid-terrain set plus the land→sea region-switch cost), gated on the main party owning at least one ship.
+1. `NavalDLC.GameComponents.NavalPartyNavigationModel.CanPlayerNavigateToPosition` — vanilla returns `false` whenever the main party is on land and the clicked position is water (this is the disabled cursor). The prefix reroutes that one case through a deliberately permissive path check (`NavigationType.All` invalid-terrain set plus the land→sea region-switch cost — more forgiving than the AI's land/sea-specific terrain sets), while the destination face is still validated for naval navigation, gated on the main party owning at least one ship.
 2. `TaleWorlds.CampaignSystem.Party.MobileParty.CheckTransitionParallel` — vanilla contains the condition `(IsMainParty && !IsCurrentlyAtSea)`, which forbids the main party from ever initiating a land→sea transition on its own (that's why you can only set sail from a port menu). A small transpiler neutralizes the `IsMainParty` clause so the main party embarks at the coast like any NPC party. Every other guard is untouched, and the main party's at-sea (disembark) behavior is identical to vanilla.
 
 If a game update changes the code shape, the patches fail safe: the transpiler logs a warning and leaves vanilla behavior intact instead of corrupting anything.
